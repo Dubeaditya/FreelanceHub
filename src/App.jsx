@@ -102,12 +102,14 @@ function App() {
             </div>
 
             <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Work on your terms.
-              <span className="block text-emerald-400">Grow your future.</span>
+              Find Freelance Jobs & Hire Skilled Freelancers.
+              <span className="block text-emerald-400">Build Your Future with FreelanceHub.</span>
             </h1>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-slate-400 md:text-lg">
-              Discover exciting projects, connect with talented professionals and turn your skills into opportunities.
+              Discover freelance projects in web development, UI/UX design, content
+              writing, and digital marketing. Connect with clients, showcase your skills,
+              hire talented professionals, and grow your career with FreelanceHub.
             </p>
 
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
@@ -200,8 +202,14 @@ function App() {
       <section id="categories" className="mx-auto max-w-7xl px-5 py-24">
         <div className="mb-12 text-center">
           <p className="text-sm font-bold uppercase tracking-widest text-emerald-600">Explore opportunities</p>
-          <h2 className="mt-3 text-3xl font-extrabold text-slate-950 md:text-4xl">Browse by Category</h2>
-          <p className="mx-auto mt-4 max-w-xl text-slate-500">Find projects that match your interests, experience and skills.</p>
+          <h2 className="mt-3 text-3xl font-extrabold text-slate-950 md:text-4xl">
+            Explore Freelance Jobs by Category
+          </h2>
+          <p className="mx-auto mt-4 max-w-xl text-slate-500">
+            Explore freelance opportunities in web development, UI/UX design,
+            mobile app development, content writing and digital marketing.
+            Find projects that match your skills and interests.
+          </p>
         </div>
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -233,8 +241,13 @@ function App() {
           <div className="mb-12 flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <div>
               <p className="text-sm font-bold uppercase tracking-widest text-emerald-600">Latest opportunities</p>
-              <h2 className="mt-3 text-3xl font-extrabold text-slate-950 md:text-4xl">Featured Projects</h2>
-              <p className="mt-3 text-slate-500">Discover projects from clients looking for talented freelancers.</p>
+              <h2 className="mt-3 text-3xl font-extrabold text-slate-950 md:text-4xl">
+                Latest Freelance Projects
+              </h2>
+              <p className="mt-3 text-slate-500">
+                Discover freelance projects posted by clients and find opportunities
+                to showcase your skills, collaborate and grow professionally.
+              </p>
             </div>
             <Link to="/jobs" className="inline-flex items-center gap-2 font-bold text-emerald-600 hover:text-emerald-700">
               View All Projects <ArrowRight size={18} />
@@ -279,9 +292,21 @@ function App() {
 
         <div className="grid gap-8 md:grid-cols-3">
           {[
-            { icon: ShieldCheck, title: 'Trusted Opportunities', desc: 'Explore project opportunities and connect with clients.' },
-            { icon: Zap, title: 'Simple Experience', desc: 'Find projects and manage your freelance journey in one place.' },
-            { icon: Users, title: 'Growing Community', desc: 'Connect with professionals and build valuable relationships.' },
+            {
+              icon: ShieldCheck,
+              title: 'Discover Freelance Opportunities',
+              desc: 'Explore freelance jobs and connect with clients looking for skilled professionals.'
+            },
+            {
+              icon: Zap,
+              title: 'Simple Freelance Experience',
+              desc: 'Search projects, submit applications and manage your freelance work in one place.'
+            },
+            {
+              icon: Users,
+              title: 'Connect with Freelancers and Clients',
+              desc: 'Build professional connections, collaborate on projects and grow your career.'
+            },
           ].map((item) => {
             const Icon = item.icon
             return (
